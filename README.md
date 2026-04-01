@@ -1,7 +1,5 @@
 # RobotControl-Core
 
-# RobotControl-Core
-
 A modular C++ library for robot kinematics and control, designed for high-performance motion planning.
 
 ## Features
